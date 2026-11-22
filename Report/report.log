@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.4)  10 NOV 2026 17:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.10.7)  11 NOV 2026 15:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/ensai/Documents/Quantifying-forest-loss-from-wildfires/Report/report.tex
-(/home/ensai/Documents/Quantifying-forest-loss-from-wildfires/Report/report.tex
+**/home/ensai/ENSAI/Quantifying-forest-loss-wildfires/Report/report.tex
+(/home/ensai/ENSAI/Quantifying-forest-loss-wildfires/Report/report.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -272,13 +272,13 @@ Package rerunfilecheck Info: File `report.out' has not changed.
 (rerunfilecheck)             Checksum: 1D1A7ED58A7CDF2320764E11C4B3FFCB;746.
  ) 
 Here is how much of TeX's memory you used:
- 8819 strings out of 476182
- 136843 string characters out of 5795595
+ 8819 strings out of 474222
+ 136816 string characters out of 5748733
  1934975 words of memory out of 5000000
- 30738 multiletter control sequences out of 15000+600000
+ 30991 multiletter control sequences out of 15000+600000
  562016 words of font info for 49 fonts, out of 8000000 for 9000
- 14 hyphenation exceptions out of 8191
- 75i,8n,79p,824b,442s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 1141 hyphenation exceptions out of 8191
+ 75i,8n,79p,815b,442s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
 Output written on report.pdf (2 pages, 8004378 bytes).
 PDF statistics:
