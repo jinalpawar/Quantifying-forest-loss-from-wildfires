@@ -14,3 +14,6 @@ wheels/
 *.fls
 *.log
 *.synctex.gz
+
+#image folder (files quite large...)
+images/
