@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "cryptography>=43.0.3",
     "earthengine-api>=1.7.47",
     "ffmpeg>=1.4",
     "geemap>=0.38.9",
@@ -15,6 +16,8 @@ dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.3",
     "pandas>=3.0.6",
+    "pydrive2>=1.21.3",
+    "pyopenssl>=24.2.1",
     "rasterio>=1.5.2",
 ]
 
