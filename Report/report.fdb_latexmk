@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1795874936.7197 "/home/ensai/ENSAI/Quantifying-forest-loss-wildfires/Report/report.tex" "report.pdf" "report" 1795874938.19938 0
+["pdflatex"] 1797671077.15871 "/home/ensai/Documents/Quantifying-forest-loss-from-wildfires/Report/report.tex" "report.pdf" "report" 1797671078.32225 0
   "/etc/texmf/web2c/texmf.cnf" 1773241691.49999 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/ensai/ENSAI/Quantifying-forest-loss-wildfires/Report/report.tex" 1795871937.50865 2972 22515cffdaca9cb9e2742acfda32554c ""
+  "/home/ensai/Documents/Quantifying-forest-loss-from-wildfires/Report/report.tex" 1797671076.98372 2974 3a926a7bb36182098afd5d27e6655bc9 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm" 1136768653 1524 4414a8315f39513458b80dfc63bff03a ""
@@ -62,12 +62,12 @@
   "/usr/share/texlive/texmf-dist/tex/latex/url/url.sty" 1388531844 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
-  "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1791408483.78814 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
-  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1791408508 8213532 3ad7b0ddc54c640f6d8032196ed6f3aa ""
-  "images/visualizing.png" 1795874936.16845 6171762 b78302942424eab9f49f5ee8191725b4 ""
-  "report.aux" 1795874938.13747 1197 1f024b7b7bba7b2799c3293ec0da9254 "pdflatex"
-  "report.out" 1795874938.13847 746 1d1a7ed58a7cdf2320764e11c4b3ffcb "pdflatex"
-  "report.tex" 1795871937.50865 2972 22515cffdaca9cb9e2742acfda32554c ""
+  "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1773241704.81338 5312232 f3296911be9cc021788f3f879cf0a47d ""
+  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1793790008 6800791 c671a374af04a27ee236f66c843cf2c8 ""
+  "images/visualizing.png" 1797670450.58663 10581028 9cf73fd81eac0eeaf63c64839f40bb4e ""
+  "report.aux" 1797671078.29168 1197 1f024b7b7bba7b2799c3293ec0da9254 "pdflatex"
+  "report.out" 1797671078.29168 746 1d1a7ed58a7cdf2320764e11c4b3ffcb "pdflatex"
+  "report.tex" 1797671076.98372 2974 3a926a7bb36182098afd5d27e6655bc9 ""
   (generated)
   "report.aux"
   "report.log"
